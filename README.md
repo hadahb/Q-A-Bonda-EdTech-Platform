@@ -7,7 +7,9 @@ This project is part of the Bonda (bondamw.com) EdTech Initiative, developed und
 - Supports MCQ, structured and essay questions
 - Excel upload for bulk insertion
 - Download all questions in JSON format
-- Clean Bootstrap 5 interface ## Tech Stack - PHP 8+ - PDO (MySQL)
+- Clean Bootstrap 5 interface
+
+## Tech Stack - PHP 8+ - PDO (MySQL)
 - Bootstrap 5 - PhpSpreadsheet
 - XAMPP - Git/GitHub for version control ## Database Schema
 
