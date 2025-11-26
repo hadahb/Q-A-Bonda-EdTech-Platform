@@ -65,7 +65,7 @@ CREATE TABLE answers (
 
 
 ## Project Structure
-bonda_qna/  
+Q-A-Module-Bonda-EdTech-Platform/  
 │  
 ├── assets/  
 │   └── bonda_logo.jpg  
