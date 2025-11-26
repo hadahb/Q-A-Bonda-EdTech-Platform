@@ -65,7 +65,7 @@ CREATE TABLE answers (
 
 
 ## Project Structure
-Q-A-Module-Bonda-EdTech-Platform/  
+Q-A-Bonda-EdTech-Platform/  
 │  
 ├── assets/  
 │   └── bonda_logo.jpg  
@@ -97,4 +97,4 @@ Q-A-Module-Bonda-EdTech-Platform/
 -  project into htdocs
 -  Import database
 -  Configure config.php
--  Run via http://localhost/Q-A-Module-Bonda-EdTech-Platform/pages/
+-  Run via http://localhost/Q-A-Bonda-EdTech-Platform/pages/
