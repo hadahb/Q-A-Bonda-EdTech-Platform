@@ -12,7 +12,7 @@ This project is part of the Bonda (bondamw.com) EdTech Initiative, developed und
 ## Tech Stack 
 - PHP 8+
 - PDO (MySQL)
-- Bootstrap 5 - PhpSpreadsheet
+- Bootstrap 5
 - XAMPP - Git/GitHub for version control 
 
 ## Database Schema
