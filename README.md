@@ -97,4 +97,4 @@ Q-A-Bonda-EdTech-Platform/
 -  project into htdocs
 -  Import database
 -  Configure config.php
--  Run via http://localhost/Q-A-Bonda-EdTech-Platform/pages/
+-  Run via http://localhost/Q-A-Bonda-EdTech-Platform-main/pages/
